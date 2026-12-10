@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35835271/README.md)
 <div align="center">
 
 # Chitransh Mall
@@ -30,6 +29,7 @@ Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesfor
 | :--- | :---: | :--- | :--- |
 | **[Employee Management System (EMS)](https://github.com/Chitransh6827/salesforce-ems-leave-accounting-portfolio)** | ![Live](https://img.shields.io/badge/Public_Repo-2EA043?style=flat-square) | Permission-gated HR & leave accounting prototype with policy validation, 8 automated Flows, and an immutable ledger across 11 custom objects. | `Flows` `Security` `Custom Objects` `Data Loader` |
 | **[Salesforce XML Account Importer](https://github.com/Chitransh6827/salesforce-xml-account-importer)** | ![Live](https://img.shields.io/badge/Public_Repo-2EA043?style=flat-square) | Visualforce + Apex utility implementing multiple XML parsing approaches (`DOM.Document` / `DOM.XmlNode`) to bulk-insert standard `Account` records, with sample payloads. | `Apex` `Visualforce` `XML` `Bulk DML` |
+| **[Salesforce Indian Pincode Lookup](https://github.com/Chitransh6827/salesforce-indian-pincode-lookup)** | ![Live](https://img.shields.io/badge/Public_Repo-2EA043?style=flat-square) | Visualforce + Apex REST callout integration querying the India Post API (`api.postalpincode.in`) and parsing JSON responses via `System.JSONParser` to dynamically render post office locations. | `Apex` `Visualforce` `REST API` `JSON` |
 | **TerraBuild Equipment — Sales Cloud Capstone** <!-- TODO: Add repo link once published --> | ![Upcoming](https://img.shields.io/badge/Upcoming_%C2%B7_In_Build-D97706?style=flat-square) | Full-lifecycle Sales Cloud & SAP integration architecture for heavy construction machinery (sales, rentals, service) mapped across 34 requirements. | `Sales Cloud` `Apex` `Platform Events` `Bulk API v2` |
 
 #### Architecture Deep-Dives
@@ -39,12 +39,12 @@ Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesfor
 
 <br/>
 
-* **Requirements & Design:** Mapped all **34 business requirements** using a requirement-ID traceability matrix across a six-part solution design.
-* **Data Model:** Built on **12 standard Sales Cloud objects**, kept lean with only **4 custom objects** (`Demo Request`, `Opportunity Competitor`, `Competitor Master`, `Rental Reservation`) and **3 Opportunity record types**.
-* **Security & Isolation:** Protected margin data and isolated dealer records using private Org-Wide Defaults, sharing rules, permission sets, and field-level security across **9 user types**—verified via **10 "login as" test cases**.
-* **Automation vs. Code:** Solved **12 of 16** automation requirements declaratively (Flows, validation rules, approval processes) and **4 in Apex** (rental overlap checks, delete protection, SAP callouts), all engineered for **2,000-record bulk loads**.
-* **SAP Integration & Data Strategy:** Designed credit checks, sales orders, and nightly invoice sync using **Named Credentials**, **Platform Events**, **Queueable Apex**, **Bulk API v2**, and retry logging—intentionally keeping **52 million yearly telematics rows** off-platform.
-* **Quality & Migration:** Authored a **16-case test plan** (bulk, approvals, security) and a migration strategy for **15,000 accounts** and **25,000 machines**.
+- **Requirements & Design:** Mapped all **34 business requirements** using a requirement-ID traceability matrix across a six-part solution design.
+- **Data Model:** Built on **12 standard Sales Cloud objects**, kept lean with only **4 custom objects** (`Demo Request`, `Opportunity Competitor`, `Competitor Master`, `Rental Reservation`) and **3 Opportunity record types**.
+- **Security & Isolation:** Protected margin data and isolated dealer records using private Org-Wide Defaults, sharing rules, permission sets, and field-level security across **9 user types**—verified via **10 "login as" test cases**.
+- **Automation vs. Code:** Solved **12 of 16** automation requirements declaratively (Flows, validation rules, approval processes) and **4 in Apex** (rental overlap checks, delete protection, SAP callouts), all engineered for **2,000-record bulk loads**.
+- **SAP Integration & Data Strategy:** Designed credit checks, sales orders, and nightly invoice sync using **Named Credentials**, **Platform Events**, **Queueable Apex**, **Bulk API v2**, and retry logging—intentionally keeping **52 million yearly telematics rows** off-platform.
+- **Quality & Migration:** Authored a **16-case test plan** (bulk, approvals, security) and a migration strategy for **15,000 accounts** and **25,000 machines**.
 
 </details>
 
@@ -53,11 +53,11 @@ Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesfor
 
 <br/>
 
-* **Repository:** [Chitransh6827/salesforce-ems-leave-accounting-portfolio](https://github.com/Chitransh6827/salesforce-ems-leave-accounting-portfolio)
-* **Data Model:** **11 custom objects** (`Employee`, `Department`, `Leave Request`, `Leave Balance`, `Attendance`, `Payroll`, and supporting objects) structured with lookup relationships.
-* **Automation:** **8 Flows** handling leave balance tracking, automatic approver assignment, balance deduction on approval, and absence marking.
-* **Policy & Access Control:** Validation rules blocking invalid leave requests, backed by private Org-Wide Defaults and **3 permission sets** (`HR Admin`, `Department Manager`, `Employee`).
-* **Data & Reporting:** Loaded **100+ sample records** via Data Loader, built HR reports, and resolved Flow edge cases discovered during testing *(dashboard in progress)*.
+- **Repository:** [Chitransh6827/salesforce-ems-leave-accounting-portfolio](https://github.com/Chitransh6827/salesforce-ems-leave-accounting-portfolio)
+- **Data Model:** **11 custom objects** (`Employee`, `Department`, `Leave Request`, `Leave Balance`, `Attendance`, `Payroll`, and supporting objects) structured with lookup relationships.
+- **Automation:** **8 Flows** handling leave balance tracking, automatic approver assignment, balance deduction on approval, and absence marking.
+- **Policy & Access Control:** Validation rules blocking invalid leave requests, backed by private Org-Wide Defaults and **3 permission sets** (`HR Admin`, `Department Manager`, `Employee`).
+- **Data & Reporting:** Loaded **100+ sample records** via Data Loader, built HR reports, and resolved Flow edge cases discovered during testing *(dashboard in progress)*.
 
 </details>
 
@@ -92,8 +92,8 @@ Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesfor
 
 ### Training & Education
 
-* **Trailhead — [Explorer Rank](https://www.salesforce.com/trailblazer/chitransh6827):** 4,000+ points · 26 badges · Completed *Salesforce Platform Foundations*
-* **B.Tech in Computer Science & Engineering** — *Babu Banarasi Das University* (Graduated Nov 2025 · **CGPA: 8.16 / 10**)  
+- **Trailhead — [Explorer Rank](https://www.salesforce.com/trailblazer/chitransh6827):** 4,000+ points · 26 badges · Completed *Salesforce Platform Foundations*
+- **B.Tech in Computer Science & Engineering** — *Babu Banarasi Das University* (Graduated Nov 2025 · **CGPA: 8.16 / 10**)  
   *Core Coursework:* Database Systems · Object-Oriented Programming · Software Development Life Cycle (SDLC)
 
 ---

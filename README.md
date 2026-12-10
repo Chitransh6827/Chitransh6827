@@ -6,7 +6,7 @@
 *Lucknow, India · Open to Salesforce Dev, Admin & Trainee Roles*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chitransh_Mall-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chitranshmall)
-[![Trailblazer](https://img.shields.io/badge/Trailblazer-Explorer_%C2%B7_26_Badges-0176D3?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/chitransh6827)
+[![Trailblazer](https://img.shields.io/badge/Trailblazer-Profile-0176D3?style=for-the-badge&logo=salesforce&logoColor=white)](https://www.salesforce.com/trailblazer/chitransh6827)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chitranshmall6827@gmail.com)
 
 </div>
@@ -15,11 +15,10 @@
 
 ### About Me
 
-Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesforce solutions under the mentorship of a former Salesforce developer. I specialize in **declarative-first architecture**, **private-by-default security models**, and **bulk-safe Apex & REST/XML integrations**—turning complex business requirements into clean, maintainable org designs.
+Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesforce solutions focused on **declarative-first architecture**, **private-by-default security models**, and **bulk-safe Apex & REST/XML integrations**—turning complex business requirements into clean, maintainable org designs.
 
 - **Core Focus:** Sales Cloud · Record-Triggered & Screen Flows · Apex · Security & Access Control
 - **Currently Building:** Lightning Web Components (LWC) & full-lifecycle Sales Cloud + SAP integration capstone
-- **Trailhead:** Explorer Rank · 4,000+ points · 26 Badges
 
 ---
 
@@ -33,6 +32,19 @@ Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesfor
 | **TerraBuild Equipment — Sales Cloud Capstone** <br/> ![Upcoming](https://img.shields.io/badge/In_Build-D97706?style=flat-square) | Full-lifecycle Sales Cloud & SAP integration architecture for heavy construction machinery (sales, rentals, service) mapped across 34 requirements. | `Sales Cloud` `Apex` `Platform Events` `Bulk API v2` |
 
 <details>
+<summary><b>Architecture Deep-Dive: Employee Management System (EMS)</b></summary>
+
+<br/>
+
+- **Repository:** [Chitransh6827/salesforce-ems-leave-accounting-portfolio](https://github.com/Chitransh6827/salesforce-ems-leave-accounting-portfolio)
+- **Data Model:** **11 custom objects** (`Employee`, `Department`, `Leave Request`, `Leave Balance`, `Attendance`, `Payroll`, etc.) structured with lookup relationships.
+- **Automation:** **8 Flows** handling leave balance tracking, automatic approver assignment, balance deduction on approval, and absence marking.
+- **Policy & Access Control:** Validation rules blocking invalid leave requests, backed by private OWD and **3 permission sets** (`HR Admin`, `Department Manager`, `Employee`).
+- **Data & Reporting:** Loaded **100+ sample records** via Data Loader and built HR reports *(dashboard in progress)*.
+
+</details>
+
+<details>
 <summary><b>Architecture Deep-Dive: TerraBuild Equipment (Sales Cloud Capstone)</b></summary>
 
 <br/>
@@ -43,19 +55,6 @@ Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesfor
 - **Automation vs. Code:** Solved **12 of 16** automation requirements declaratively (Flows, validation rules, approval processes) and **4 in Apex** (rental overlap checks, delete protection, SAP callouts), engineered for **2,000-record bulk loads**.
 - **SAP Integration:** Designed credit checks, sales orders, and nightly invoice sync using **Named Credentials**, **Platform Events**, **Queueable Apex**, **Bulk API v2**, and retry logging—keeping **52M yearly telematics rows** off-platform.
 - **Quality & Migration:** Authored a **16-case test plan** and a migration strategy for **15,000 accounts** and **25,000 machines**.
-
-</details>
-
-<details>
-<summary><b>Architecture Deep-Dive: Employee Management System (EMS)</b></summary>
-
-<br/>
-
-- **Repository:** [Chitransh6827/salesforce-ems-leave-accounting-portfolio](https://github.com/Chitransh6827/salesforce-ems-leave-accounting-portfolio)
-- **Data Model:** **11 custom objects** (`Employee`, `Department`, `Leave Request`, `Leave Balance`, `Attendance`, `Payroll`, etc.) structured with lookup relationships.
-- **Automation:** **8 Flows** handling leave balance tracking, automatic approver assignment, balance deduction on approval, and absence marking.
-- **Policy & Access Control:** Validation rules blocking invalid leave requests, backed by private OWD and **3 permission sets** (`HR Admin`, `Department Manager`, `Employee`).
-- **Data & Reporting:** Loaded **100+ sample records** via Data Loader and built HR reports *(dashboard in progress)*.
 
 </details>
 

@@ -27,7 +27,7 @@ Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesfor
 | Project & Status | What It Solves | Core Stack |
 | :--- | :--- | :--- |
 | **[Employee Management System (EMS)](https://github.com/Chitransh6827/salesforce-ems-leave-accounting-portfolio)** <br/> ![Live](https://img.shields.io/badge/Public_Repo-2EA043?style=flat-square) | Permission-gated HR & leave accounting prototype with policy validation, 8 automated Flows, and an immutable ledger across 11 custom objects. | `Flows` `Security` `Custom Objects` `Data Loader` |
-| **[Salesforce Indian Pincode Lookup](https://github.com/Chitransh6827/salesforce-indian-pincode-lookup)** <br/> ![Live](https://img.shields.io/badge/Public_Repo-2EA043?style=flat-square) | Live HTTP GET REST callout to the India Post API (`api.postalpincode.in`) using `System.JSONParser` and AJAX Visualforce `reRender` to display post office locations. | `Apex` `Visualforce` `REST API` `JSON` |
+| **[Salesforce Indian Pincode Lookup](https://github.com/Chitransh6827/salesforce-indian-pincode-lookup)** <br/> ![Live](https://img.shields.io/badge/Public_Repo-2EA043?style=flat-square) | Live HTTP GET REST callout to the India Post API (`api.postalpincode.in`) using `System.JSONParser`, AJAX Visualforce `reRender`, and `HttpCalloutMock` unit tests. | `Apex` `REST API` `HttpCalloutMock` `Visualforce` |
 | **[Salesforce XML Account Importer](https://github.com/Chitransh6827/salesforce-xml-account-importer)** <br/> ![Live](https://img.shields.io/badge/Public_Repo-2EA043?style=flat-square) | Visualforce + Apex utility implementing multiple XML parsing approaches (`DOM.Document` / `DOM.XmlNode`) to bulk-insert standard `Account` records, with sample payloads. | `Apex` `Visualforce` `XML` `Bulk DML` |
 | **TerraBuild Equipment — Sales Cloud Capstone** <br/> ![Upcoming](https://img.shields.io/badge/In_Build-D97706?style=flat-square) | Full-lifecycle Sales Cloud & SAP integration architecture for heavy construction machinery (sales, rentals, service) mapped across 34 requirements. | `Sales Cloud` `Apex` `Platform Events` `Bulk API v2` |
 
@@ -80,7 +80,7 @@ Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesfor
 | :--- | :--- |
 | **Admin & Sales Cloud** | Custom Objects, Relationships, Record Types, Formula Fields, Leads, Accounts, Opportunities, Products, Price Books, Quotes, Reports |
 | **Automation & Security** | Record-Triggered & Screen Flows, Validation Rules, Approval Processes, OWD, Profiles, Permission Sets, Role Hierarchy, Sharing Rules, FLS |
-| **Development & Integration** | Apex, SOQL, Triggers, Visualforce, LWC *(in progress)*, REST API, JSON, XML, Named Credentials, Platform Events, Queueable Apex, Bulk API v2 |
+| **Development & Integration** | Apex, SOQL, Triggers, Apex Testing (`HttpCalloutMock`), Visualforce, LWC *(in progress)*, REST API, JSON, XML, Named Credentials, Platform Events, Queueable Apex, Bulk API v2 |
 | **Tooling** | Salesforce DX, Salesforce CLI, Data Loader, Developer Console, VS Code, Git, GitHub |
 
 ---

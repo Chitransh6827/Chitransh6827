@@ -86,15 +86,10 @@ Computer Science graduate (**B.Tech CSE, 8.16 CGPA**) building hands-on Salesfor
 
 ---
 
-### Education & GitHub Activity
+### Education & Training
 
 - **B.Tech in Computer Science & Engineering** — *Babu Banarasi Das University* (Nov 2025 · **CGPA: 8.16 / 10**)
 - **Trailhead:** [Explorer Rank](https://www.salesforce.com/trailblazer/chitransh6827) · Completed *Salesforce Platform Foundations*
-
-<div align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=Chitransh6827&show_icons=true&theme=transparent&hide_border=true&title_color=0176D3&icon_color=0176D3&text_color=8B949E" alt="GitHub Stats" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chitransh6827&layout=compact&theme=transparent&hide_border=true&title_color=0176D3&text_color=8B949E" alt="Top Languages" />
-</div>
 
 ---
 
